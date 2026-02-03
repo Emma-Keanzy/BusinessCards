@@ -1,0 +1,97 @@
+/* Main Page Styling */
+
+    .nav-wrapper {
+        display: flex;
+        justify-content: space-around;
+      
+    }
+
+    body {
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        margin: 20;
+    }
+        
+
+     .card{  
+        width: 400px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 20px;
+        display: flex;
+        justify-content: space-around;
+         border: 1px dotted blue;
+         background: #ddebf8;
+         color: #2b2839;
+         border-bottom: 6px solid #d8cefe;
+        
+    }
+
+    .border-blue{
+        border: 1px dotted blue;
+    }
+
+    article{
+        text-align: center;
+    }
+.Emmanuel-img{
+    width: 150px;
+    height: auto;
+    border-radius: 8px;
+}
+h1 {
+    color: #333;
+    font-size: 2.5rem;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #555;
+    font-size: 1.8rem;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+ul {
+    list-style-type: disc;
+    margin-left: 20px;
+    color: #666;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+p {
+    color: #666;
+    font-size: 1rem;
+}
+
+a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+input[type="text"] {
+    display: block;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+    width: 400px;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #e6eef7;
+    color: rgb(15, 14, 14);
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-left: 10px;
+}
